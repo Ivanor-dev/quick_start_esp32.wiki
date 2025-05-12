@@ -15,5 +15,4 @@
 
 ### Connections
 
-### Librareis for fast prototype
 
