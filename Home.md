@@ -8,6 +8,8 @@
 * [MQTT for ESP32](https://youtu.be/YLPakZHaNQQ?si=SusIwNNYydqa1alX)
 
 ### FreeRTOS
+* [Tasks and Mutex](https://youtu.be/7rbZFcqTaGc?si=k7RJzJKW4xoysf4z)
+* [Semaphore, Queue, EventGroup and Notification](https://youtu.be/s6RPzYDAMDM?si=VC4PkCp_8KmbizPv)
 
 ### Module Datasheets
 
